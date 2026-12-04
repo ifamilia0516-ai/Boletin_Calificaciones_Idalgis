@@ -7,10 +7,12 @@ Aplicación de escritorio creada en C# y Windows Forms para registrar las notas 
 
  ¿Qué permite hacer?
  
-Registrar las notas de cuatro períodos por asignatura.
-Calcular promedios automáticamente.
-Identificar asignaturas aprobadas, en recuperación o reprobadas.
-Consultar el promedio y la situación general del estudiante.
- Asignaturas
+1.Registrar las notas de cuatro períodos por asignatura.
+2.Calcular promedios automáticamente.
+3.Identificar asignaturas aprobadas, en recuperación o reprobadas.
+4.Consultar el promedio y la situación general del estudiante.
+
+# Asignaturas
+
 Matemática · Lengua Española · Ciencias Naturales · Inglés · Informática
 ---
