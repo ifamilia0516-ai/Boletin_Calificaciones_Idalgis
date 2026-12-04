@@ -16,3 +16,4 @@ Aplicación de escritorio creada en C# y Windows Forms para registrar las notas 
 
 Matemática · Lengua Española · Ciencias Naturales · Inglés · Informática
 ---
+![Captura de evidencias del Boletín de Calificaciones](https://github.com/ifamilia0516-ai/Boletin_Calificaciones_Idalgis/blob/main/Cap%20de%20evidencias.png?raw=true)
